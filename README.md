@@ -76,9 +76,24 @@ streamlit run app.py
 
 ---
 
+## Live Demo
+
+https://heart-disease-prediction-b8vbug9dwgkjfdgehyd93q.streamlit.app/
+
 ## 📸 Screenshots
 
-(Add screenshots after deployment.)
+### Home Page
+
+![Home](screenshots/home.png)
+
+### Input Form
+
+![Input](screenshots/input.png)
+
+### Prediction Result
+
+![Prediction](screenshots/prediction.png)
+
 
 ---
 
